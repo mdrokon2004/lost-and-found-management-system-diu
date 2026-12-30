@@ -29,10 +29,13 @@ A professional PHP + MySQL DBMS project for Daffodil International University.
 
 ## Setup with XAMPP
 1. Install XAMPP and start Apache + MySQL.
-2. Copy this folder into `C:/xampp/htdocs/`.
+2. Clone this repository into `C:/xampp/htdocs/` with this exact folder name, because the app builds its links from it:
+   ```bash
+   git clone https://github.com/mdrokon2004/lost-and-found-management-system-diu.git lost-and-found-management-system
+   ```
 3. Open phpMyAdmin.
 4. Import `database/database.sql`.
-5. Check `config/database.php`.
+5. Copy `config/database.example.php` to `config/database.php` and set your own MySQL details.
 6. Open `http://localhost/lost-and-found-management-system/`.
 
 ### Demo admin
@@ -42,11 +45,11 @@ Password: `ChangeMe123!`
 Change this password before any real deployment.
 
 ## Team
-- MD ROKON — 242-15-550
-- Abdullah Hell Kafi — 242-15-387
-- Md.Iftekhar Ahmmed — 242-15-664
-- Md.Meheraj Hossain — 242-15-440
-- Md.Fayaz — 242-15-452
+- MD ROKON
+- Abdullah Hell Kafi
+- Md.Iftekhar Ahmmed
+- Md.Meheraj Hossain
+- Md.Fayaz
 
 ## Git workflow
 Branches:
@@ -75,8 +78,4 @@ This package is a strong runnable academic foundation. Before live deployment, r
 - The navbar and homepage expose separate User/Admin login buttons.
 - The UI includes an iOS-style glassmorphism design with persistent Light/Dark mode.
 - Admin review pages provide **Approve / Reject** actions for Lost Reports, Found Reports, and Claims.
-
-### Demo Admin
-- Email: `admin@diu-lostfound.local`
-- Password: `ChangeMe123!`
 
